@@ -8,7 +8,7 @@ if (basename($_SERVER['PHP_SELF']) == basename(__FILE__)) {
 
 // Devolver los datos como un array
 return [
-    'token' => '8280154182:AAHivjXJpQygVmMYz8o6kvkS0zLMuCio8a4',
+    'token' => '8280154182:AAFHpPpVFM1j9Rj9uMadRG1t5dImlhMvHWk',
     'chat_id' => '1002933295891'
 ];
 ?>
